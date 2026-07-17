@@ -1,0 +1,25 @@
+name: clean_auth_app
+description: "A Clean Architecture Auth Flutter App with GetX, Dio, and GetIt"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  get: ^4.6.6
+  dio: ^5.7.0
+  get_storage: ^2.1.1
+  get_it: ^8.0.3
+  flutter_screenutil: ^5.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
